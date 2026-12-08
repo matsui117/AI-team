@@ -80,8 +80,8 @@ cd AI-team/tree/main/docs/language-processing
 git switch -c <あなたの学籍番号> 
 # ダウンロードした 02_assignment.ipynb をリポジトリ直下にコピー（同名なら上書き）
 git add 02_assignment.ipynb
-git commit -m "<あなたの学籍番号>  提出"
-git push -u origin b2250000
+git commit -m "<あなたの学籍番号> 提出"
+git push -u origin <あなたの学籍番号>
 ```
  
 4. GitHub で自分のブランチを開き、ノートブックが反映されているか確認する

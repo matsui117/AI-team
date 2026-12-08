@@ -75,12 +75,12 @@
 3. 以下のコマンドでブランチを作ってプッシュする（`b2250000` は自分の学籍番号に置き換える）
  
 ```bash
-git clone https://github.com/<ユーザー名>/<リポジトリ名>.git
-cd <リポジトリ名>
-git switch -c b2250000
+git clone https://github.com/matsui117/AI-team/tree/main/docs/language-processing.git
+cd AI-team/tree/main/docs/language-processing
+git switch -c <あなたの学籍番号> 
 # ダウンロードした 02_assignment.ipynb をリポジトリ直下にコピー（同名なら上書き）
 git add 02_assignment.ipynb
-git commit -m "b2250000 提出"
+git commit -m "<あなたの学籍番号>  提出"
 git push -u origin b2250000
 ```
  

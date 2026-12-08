@@ -6,10 +6,10 @@
 
 | メニュー | 内容 |
 | --- | --- |
-| [言語処理](docs/language-processing/README.md) | テキストの分析・分類・要約 |
-| [音声処理](docs/speech-processing/README.md) | 音声の文字起こし・読み上げ |
-| [画像処理](docs/image-processing/README.md) | 画像の加工・分類・物体検出 |
-| [API](docs/api/README.md) | API の呼び出し・データの受け渡し |
+| [言語処理](docs/language-processing/README.md) | |
+| [音声処理](docs/speech-processing/README.md) | |
+| [画像処理](docs/image-processing/README.md) | |
+| [API](docs/api/README.md) | |
 | [GitHub](docs/README.md) | リポジトリ作成、権限設定、PR・相互レビュー、コンフリクト解消の演習 |
 
 ## 変更を加えるときの注意

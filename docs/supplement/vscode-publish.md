@@ -1,6 +1,6 @@
 # 補足資料：VSCodeからのリポジトリ作成と公開
 
-[目次に戻る](../../README.md#補足資料の目次) ｜ [VSCodeでの操作方法](vscode.md)
+[目次に戻る](../README.md#補足資料の目次) ｜ [VSCodeでの操作方法](vscode.md)
 
 PC上のフォルダーから作業を始めるときは、VSCodeの標準機能でローカルリポジトリを作り、GitHubに公開できます。授業でチーム用リポジトリを用意するときは、[ブラウザでの作成手順](../01-repository.md)を基本とします。すでに共有リポジトリがある場合は、そのリポジトリを[clone](vscode.md#リポジトリをcloneする)します。
 
@@ -27,4 +27,4 @@ PCにGitとVSCodeを用意し、Gitの初期設定を済ませます。[GitHub-s
 
 **Publish to GitHub** は新しいGitHubリポジトリを作る操作です。すでに共有先がある場合に作業ブランチだけを送る操作は **Publish Branch** です。[公開範囲と初期ファイルの説明](../01-repository.md)
 
-[目次に戻る](../../README.md#補足資料の目次) ｜ [VSCodeでの操作方法](vscode.md)
+[目次に戻る](../README.md#補足資料の目次) ｜ [VSCodeでの操作方法](vscode.md)

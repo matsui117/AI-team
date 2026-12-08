@@ -1,6 +1,6 @@
 # 03 権限の設定
 
-[← 02 Collaboratorの設定](02-collaborator.md) ｜ [目次に戻る](../README.md#補足資料の目次) ｜ [04 Reviewerの設定 →](04-reviewer.md)
+[← 02 Collaboratorの設定](02-collaborator.md) ｜ [目次に戻る](README.md#補足資料の目次) ｜ [04 Reviewerの設定 →](04-reviewer.md)
 
 > **この章の目標**　リポジトリの所有者と共同作業者ができる操作を確認し、チームの作業ルールを決める。
 
@@ -81,4 +81,4 @@ Rulesetsを適用できる環境では、リポジトリの管理者が以下の
 
 [Organizationの役割](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization) ｜ [保護されたブランチ](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
 
-[← 02 Collaboratorの設定](02-collaborator.md) ｜ [目次に戻る](../README.md#補足資料の目次) ｜ [04 Reviewerの設定 →](04-reviewer.md)
+[← 02 Collaboratorの設定](02-collaborator.md) ｜ [目次に戻る](README.md#補足資料の目次) ｜ [04 Reviewerの設定 →](04-reviewer.md)

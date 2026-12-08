@@ -3,53 +3,10 @@
 
 ## お品書き
 
-| メニュー | フォルダ（作成予定） | 内容 |
-| --- | --- | --- |
-| 言語処理 | `language-processing/` | テキストの分析・分類・要約 |
-| 音声処理 | `speech-processing/` | 音声の文字起こし・読み上げ |
-| API | `api/` | API の呼び出し・データの受け渡し |
-
-- [チーム開発の補足資料](#補足資料の目次)
-- [チーム開発の演習](exercise/README.md)
-
-## 12.2 GitHubを使ったチーム開発
-
-## リポジトリの概要
-
-12月2日の学習で使う、GitHubを用いたチーム開発の補足教材です。
-
-## 学習目標
-
-- チームで使うリポジトリを作成し、公開範囲と初期ファイルを選べる。
-- メンバーをCollaborator（共同作業者）として招待し、参加状況と権限を確認できる。
-- 作業ブランチからPRを作成し、別のメンバーのレビューを経て `main` にマージできる。
-
-## 補足資料の目次
-
-| 章番号 | タイトル | 学習内容 |
-|---|---|---|
-| 01 | [リポジトリの作成](docs/01-repository.md) | リポジトリ名、公開範囲、README・.gitignore・Licenseの設定 |
-| 02 | [Collaboratorの設定](docs/02-collaborator.md) | メンバーの招待、承認、参加状況の確認 |
-| 03 | [権限の設定](docs/03-permissions.md) | 所有者と共同作業者の権限、`main` に取り込むルール |
-| 04 | [Reviewerの設定](docs/04-reviewer.md) | PRの作成、レビュー依頼、修正、マージ |
-
-- [補足資料：VSCodeでの操作方法](docs/supplement/vscode.md)
-- [補足資料：VSCodeからのリポジトリ作成と公開](docs/supplement/vscode-publish.md)
-- [補足資料：Organizationの作成と管理](docs/supplement/organization.md)
-
-## 操作方法の対応表
-
-チームの設定はGitHubのブラウザ画面で行います。ブランチ操作、編集、変更の反映、コンフリクト解消は、ブラウザとVSCodeから選べます。PRの作成とレビューにはブラウザを使えます。VSCodeで行う場合は、任意でGitHub Pull Requests拡張機能を使えます。
-
-## 演習
-
-課題1・2は当日の演習です。Pythonの商品購入システムを題材に、PRと相互レビュー、コンフリクトの解消に取り組みます。
-
-- [チーム開発演習と課題](exercise/README.md)
-- [演習で使用する参考資料](docs/exercise-workflow.md)
-
-## 参考資料
-
-- [GitHub-study](https://github.com/study-team-117/Github-study)
-- [GitHub-study 03 チーム開発の基本](https://github.com/study-team-117/Github-study/blob/main/docs/03-team.md)
-- [GitHub Docs](https://docs.github.com/ja)
+| メニュー | 内容 |
+| --- | --- |
+| [言語処理](docs/language-processing/README.md) | テキストの分析・分類・要約 |
+| [音声処理](docs/speech-processing/README.md) | 音声の文字起こし・読み上げ |
+| [API](docs/api/README.md) | API の呼び出し・データの受け渡し |
+| [GitHubを使ったチーム開発](docs/README.md) | リポジトリ作成、権限設定、PR とレビュー |
+| [チーム開発の演習](exercise/README.md) | 相互レビューとコンフリクト解消 |

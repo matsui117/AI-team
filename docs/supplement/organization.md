@@ -1,6 +1,6 @@
 # 補足資料：Organizationの作成と管理
 
-[目次に戻る](../../README.md#補足資料の目次) ｜ [03 権限の設定](../03-permissions.md)
+[目次に戻る](../README.md#補足資料の目次) ｜ [03 権限の設定](../03-permissions.md)
 
 当日の演習ではOrganizationの作成は任意です。[01 リポジトリの作成](../01-repository.md)と[02 Collaboratorの設定](../02-collaborator.md)に沿って、個人アカウントのPrivateリポジトリで進められます。
 
@@ -86,4 +86,4 @@ GitHub Teamの料金は対象ユーザーのシート数に応じてかかりま
 - **必要な権限だけを渡す**　招待先を確認し、作業内容に合わせて役割を割り当てます。離任時は **People** と **Teams** のメンバー一覧に加え、リポジトリの **Manage access** も確認します。
 - **2要素認証（2FA）の要件を確認する**　Organizationで2FAが必須の場合、招待された人は承認前に自分のGitHubアカウントで2FAを設定します。[GitHub Docs：Organizationへの招待](https://docs.github.com/en/organizations/managing-membership-in-your-organization/inviting-users-to-join-your-organization)
 
-[目次に戻る](../../README.md#補足資料の目次) ｜ [03 権限の設定](../03-permissions.md)
+[目次に戻る](../README.md#補足資料の目次) ｜ [03 権限の設定](../03-permissions.md)

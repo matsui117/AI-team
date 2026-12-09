@@ -72,11 +72,11 @@
  
 1. Colab で「ランタイム → ランタイムを再起動してすべてのセルを実行」を選び、最後まで動くことを確認する
 2. 「ファイル → ダウンロード → .ipynb をダウンロード」で、実行済みのノートブックを保存する
-3. 以下のコマンドでブランチを作ってプッシュする（`b2250000` は自分の学籍番号に置き換える）
+3. 以下のコマンドでブランチを作ってプッシュする
  
 ```bash
-git clone https://github.com/matsui117/AI-team/tree/main/docs/language-processing.git
-cd AI-team/tree/main/docs/language-processing
+git clone https://github.com/matsui117/AI-team.git
+cd AI-team
 git switch -c <あなたの学籍番号> 
 # ダウンロードした 02_assignment.ipynb をリポジトリ直下にコピー（同名なら上書き）
 git add 02_assignment.ipynb

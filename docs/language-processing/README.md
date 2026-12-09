@@ -64,7 +64,7 @@
 1. このリポジトリのノートブックを [Google Colab](https://colab.research.google.com/) で開きます。
 2. **最初に「ファイル → ドライブにコピーを保存」** を選び、自分のコピーで作業してください。元のファイルは編集しないでください。
 3. 課題（`02_assignment.ipynb`）では、「ランタイム → ランタイムのタイプを変更」で **T4 GPU** を選んでください。
-4. セルを選んで上から順に実行します。ショートカットキーは`Shift + Enter`です。
+4. セルを選んで上から順に実行します。`Shift + Enter`でセルを実行して次のセルに移れます。
  
 ## 課題の提出方法
  
@@ -72,11 +72,11 @@
  
 1. Colab で「ランタイム → ランタイムを再起動してすべてのセルを実行」を選び、最後まで動くことを確認する
 2. 「ファイル → ダウンロード → .ipynb をダウンロード」で、実行済みのノートブックを保存する
-3. 以下のコマンドでブランチを作ってプッシュする（`b2250000` は自分の学籍番号に置き換える）
+3. 以下のコマンドでブランチを作ってプッシュする
  
 ```bash
-git clone https://github.com/matsui117/AI-team/tree/main/docs/language-processing.git
-cd AI-team/tree/main/docs/language-processing
+git clone https://github.com/matsui117/AI-team.git
+cd AI-team
 git switch -c <あなたの学籍番号> 
 # ダウンロードした 02_assignment.ipynb をリポジトリ直下にコピー（同名なら上書き）
 git add 02_assignment.ipynb

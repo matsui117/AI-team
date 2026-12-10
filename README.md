@@ -6,7 +6,7 @@
 
 | 日付 | メニュー | 内容 |
 | --- | --- | --- |
-| | [画像処理](docs/image-processing/README.md) | |
+| 11/25 | [画像処理](docs/image-processing/README.md) | |
 | 12/2 | [GitHub](docs/README.md) | リポジトリ作成、権限設定、PR・相互レビュー、コンフリクト解消の演習 |
 | 12/9 | [言語処理](docs/language-processing/README.md) | |
 | | [音声処理](docs/speech-processing/README.md) | |

@@ -7,7 +7,7 @@
 | 日付 | メニュー | 内容 |
 | --- | --- | --- |
 | 11/25 | [画像処理](docs/image-processing/README.md) | |
-| 12/2 | [GitHub](docs/README.md) | リポジトリ作成、権限設定、PR・相互レビュー、コンフリクト解消の演習 |
+| 12/2 | [GitHub](docs/github/README.md) | リポジトリ作成、権限設定、PR・相互レビュー、コンフリクト解消の演習 |
 | 12/9 | [言語処理](docs/language-processing/README.md) | |
 | | [音声処理](docs/speech-processing/README.md) | |
 | | [API](docs/api/README.md) | |
@@ -23,4 +23,4 @@
 
 PR の説明欄には、変更した内容と確認したことを簡潔に書いてください。
 
-[PR の作成とレビューの手順](docs/04-reviewer.md)
+[PR の作成とレビューの手順](docs/github/04-reviewer.md)

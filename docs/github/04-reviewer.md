@@ -23,19 +23,19 @@
 2. ブランチのメニューに `docs/note` と入力し、`main` から作業ブランチを作成します。
 3. 作業ブランチを選んだ状態で **Add file → Create new file** を開き、`team-note.md` を作ります。「# チーム開発メモ」と、03章で決めたルールを1つ書きます。**Commit changes...** から作業ブランチにコミットします。
 
-   <a href="../images/screenshots/04-reviewer-01-create-file.png"><img src="../images/screenshots/04-reviewer-01-create-file.png" alt="docs/noteでteam-note.mdを新規作成し、Commit changesボタンを押す画面" width="520"></a>
+   <a href="../../images/screenshots/04-reviewer-01-create-file.png"><img src="../../images/screenshots/04-reviewer-01-create-file.png" alt="docs/noteでteam-note.mdを新規作成し、Commit changesボタンを押す画面" width="520"></a>
 
 4. コミット後、ブランチが `docs/note` になっていて、`team-note.md` がファイル一覧に表示されることを確認します。
 
-   <a href="../images/screenshots/04-reviewer-02-committed.png"><img src="../images/screenshots/04-reviewer-02-committed.png" alt="コミット後のdocs/noteでteam-note.mdが表示された画面" width="520"></a>
+   <a href="../../images/screenshots/04-reviewer-02-committed.png"><img src="../../images/screenshots/04-reviewer-02-committed.png" alt="コミット後のdocs/noteでteam-note.mdが表示された画面" width="520"></a>
 
 5. GitHubで **Compare & pull request** を押します。表示されない場合は **Pull requests → New pull request** を選びます。取り込み先の **base** を `main`、変更元の **compare** を `docs/note` にします。タイトルと説明に変更内容、確認したことを書き、**Create pull request** を押します。
 
-   <a href="../images/screenshots/04-reviewer-03-open-pr.png"><img src="../images/screenshots/04-reviewer-03-open-pr.png" alt="PRの作成画面でbaseがmain、compareがdocs/noteに設定されている画面" width="520"></a>
+   <a href="../../images/screenshots/04-reviewer-03-open-pr.png"><img src="../../images/screenshots/04-reviewer-03-open-pr.png" alt="PRの作成画面でbaseがmain、compareがdocs/noteに設定されている画面" width="520"></a>
 
 6. PR画面の **Reviewers** の歯車を押します。**Find a user** にGitHubユーザー名を入力し、作成者以外のメンバーを選びます。選んだ名前が **Reviewers** に表示されたら、その人にPRのURLを共有します。
 
-   <a href="../images/screenshots/04-reviewer-04-select-reviewer.png"><img src="../images/screenshots/04-reviewer-04-select-reviewer.png" alt="Reviewersの検索欄Find a userと、候補がないときのNothing to showの表示" width="520"></a>
+   <a href="../../images/screenshots/04-reviewer-04-select-reviewer.png"><img src="../../images/screenshots/04-reviewer-04-select-reviewer.png" alt="Reviewersの検索欄Find a userと、候補がないときのNothing to showの表示" width="520"></a>
 
    検索結果が **Nothing to show** の場合は、相手のユーザー名、Collaboratorの招待が承認済みか、対象リポジトリへのアクセス権限があるかを確認します。PRを操作しているアカウントも確認します。[02章の招待状況の確認](02-collaborator.md#2-4-招待状況を確認する)
 
@@ -46,11 +46,11 @@
 1. レビュー担当者はPRを開き、**Conversation** で目的と確認方法を読みます。
 2. **Files changed** で、意図したファイルだけが変更されているか、記載内容がチームで決めたルールに沿っているかを確認します。気になる行には、行の横に表示される **+** からコメントできます。
 
-   <a href="../images/screenshots/04-reviewer-05-files-changed.png"><img src="../images/screenshots/04-reviewer-05-files-changed.png" alt="Files changedタブでteam-note.mdの差分と右上のSubmit reviewボタンを示した画面" width="520"></a>
+   <a href="../../images/screenshots/04-reviewer-05-files-changed.png"><img src="../../images/screenshots/04-reviewer-05-files-changed.png" alt="Files changedタブでteam-note.mdの差分と右上のSubmit reviewボタンを示した画面" width="520"></a>
 
 3. 差分の上にある **Review changes** を押してレビューの入力画面を開きます。GitHubの画面によっては、このボタンが **Submit review** と表示されます。入力画面（画像では **Finish your review**）でレビュー結果を選び、下部の **Submit review** を押して送信します。
 
-   <a href="../images/screenshots/04-reviewer-06-submit-review.png"><img src="../images/screenshots/04-reviewer-06-submit-review.png" alt="Finish your review画面の3つの選択肢と下部のSubmit reviewボタン。作成者本人のためApproveとRequest changesは無効" width="520"></a>
+   <a href="../../images/screenshots/04-reviewer-06-submit-review.png"><img src="../../images/screenshots/04-reviewer-06-submit-review.png" alt="Finish your review画面の3つの選択肢と下部のSubmit reviewボタン。作成者本人のためApproveとRequest changesは無効" width="520"></a>
 
 | 選択肢 | 使う場面 |
 |---|---|

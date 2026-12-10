@@ -47,35 +47,35 @@ Rulesetsを適用できる環境では、リポジトリの管理者が以下の
 
 1. リポジトリの **Settings** タブを開き、左側の **Code, planning, and automation** 欄で **Rulesets** を展開します。展開された **Rulesets** を選びます。
 
-   <a href="../images/screenshots/03-permissions-01-rulesets-menu.png"><img src="../images/screenshots/03-permissions-01-rulesets-menu.png" alt="Settingsの左側メニューでRulesetsを赤枠で示した画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-01-rulesets-menu.png"><img src="../../images/screenshots/03-permissions-01-rulesets-menu.png" alt="Settingsの左側メニューでRulesetsを赤枠で示した画面" width="520"></a>
 
 2. **Rulesets** 画面で、緑色の **New ruleset** を選びます。
 
-   <a href="../images/screenshots/03-permissions-02-new-ruleset.png"><img src="../images/screenshots/03-permissions-02-new-ruleset.png" alt="Rulesets画面でプラン制限の警告とNew rulesetボタンを赤枠で示した画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-02-new-ruleset.png"><img src="../../images/screenshots/03-permissions-02-new-ruleset.png" alt="Rulesets画面でプラン制限の警告とNew rulesetボタンを赤枠で示した画面" width="520"></a>
 
 3. メニューから **New branch ruleset** を選びます。
 
-   <a href="../images/screenshots/03-permissions-03-branch-ruleset.png"><img src="../images/screenshots/03-permissions-03-branch-ruleset.png" alt="New rulesetのメニューでNew branch rulesetを示した画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-03-branch-ruleset.png"><img src="../../images/screenshots/03-permissions-03-branch-ruleset.png" alt="New rulesetのメニューでNew branch rulesetを示した画面" width="520"></a>
 
 4. **Ruleset Name** に `protect-main` と入力します。利用中のプランでルールを適用できる場合は、**Enforcement status** を **Active** にします。**Bypass list** は空欄のままにします。
 
-   <a href="../images/screenshots/03-permissions-04-basic-settings.png"><img src="../images/screenshots/03-permissions-04-basic-settings.png" alt="Ruleset NameとEnforcement statusの入力箇所、プラン制限の警告、空のBypass listが表示された画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-04-basic-settings.png"><img src="../../images/screenshots/03-permissions-04-basic-settings.png" alt="Ruleset NameとEnforcement statusの入力箇所、プラン制限の警告、空のBypass listが表示された画面" width="520"></a>
 
 5. **Target branches** 欄で **Add target** を選びます。
 
-   <a href="../images/screenshots/03-permissions-05-add-target.png"><img src="../images/screenshots/03-permissions-05-add-target.png" alt="Target branches欄のAdd targetボタンを示した画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-05-add-target.png"><img src="../../images/screenshots/03-permissions-05-add-target.png" alt="Target branches欄のAdd targetボタンを示した画面" width="520"></a>
 
 6. **Include default branch** を選びます。`team-practice` のデフォルトブランチである `main` が対象になります。
 
-   <a href="../images/screenshots/03-permissions-06-default-branch.png"><img src="../images/screenshots/03-permissions-06-default-branch.png" alt="Add targetのメニューでInclude default branchを示した画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-06-default-branch.png"><img src="../../images/screenshots/03-permissions-06-default-branch.png" alt="Add targetのメニューでInclude default branchを示した画面" width="520"></a>
 
 7. **Branch rules** 欄で **Require a pull request before merging** を有効にします。対象ブランチに変更を取り込むにはPRが必要になります。**Block force pushes** は、push権限があるメンバーによる強制pushを禁止し、対象ブランチの履歴の書き換えを防ぎます。
 
-   <a href="../images/screenshots/03-permissions-07-branch-rules.png"><img src="../images/screenshots/03-permissions-07-branch-rules.png" alt="Branch rules欄でRequire a pull request before mergingとBlock force pushesを赤枠で示した画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-07-branch-rules.png"><img src="../../images/screenshots/03-permissions-07-branch-rules.png" alt="Branch rules欄でRequire a pull request before mergingとBlock force pushesを赤枠で示した画面" width="520"></a>
 
 8. PRの追加設定で **Required approvals** を **1** にします。マージには承認レビューが1件必要になります。
 
-   <a href="../images/screenshots/03-permissions-08-required-approvals.png"><img src="../images/screenshots/03-permissions-08-required-approvals.png" alt="PRの必須設定が有効で、Required approvalsを1に設定した画面" width="520"></a>
+   <a href="../../images/screenshots/03-permissions-08-required-approvals.png"><img src="../../images/screenshots/03-permissions-08-required-approvals.png" alt="PRの必須設定が有効で、Required approvalsを1に設定した画面" width="520"></a>
 
 9. 設定内容を確認し、ページ最下部の **Create** を押してRulesetを作成します。
 

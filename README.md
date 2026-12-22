@@ -10,7 +10,7 @@
 | 12/2 | [GitHub](docs/github/README.md) | リポジトリ作成、権限設定、PR・相互レビュー、コンフリクト解消の演習 |
 | 12/9 | [言語処理](docs/language-processing/README.md) | |
 | 12/16 | [音声処理](docs/speech-processing/README.md) | |
-| 12/23 | [API](docs/api/README.md) | |
+| 12/23 | [API](docs/api/gemini-api-workshop/API-study/README.md) | |
 
 ## 変更を加えるときの注意
 

@@ -1,5 +1,7 @@
 # APIを使ってみよう！Gemini APIで簡易チャットAIを開発する
 
+[お品書きに戻る](../../../../README.md#お品書き)
+
 大学生向け・約40分のAPI入門勉強会です。Google AI StudioでGemini APIのAPIキーを取得し、Google ColabとPythonからAPIを呼び出します。
 
 ## この勉強会のゴール

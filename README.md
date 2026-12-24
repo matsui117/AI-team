@@ -6,7 +6,7 @@
 
 | 日付 | メニュー | 内容 |
 | --- | --- | --- |
-| 11/25 | [画像処理](docs/image-processing/README.md) | 詳細は未掲載 |
+| 11/25 | [画像処理](docs/image-processing/README.md) |  |
 | 12/2 | [GitHub](docs/github/README.md) | リポジトリ作成、権限設定、PR・相互レビュー、コンフリクト解消の演習 |
 | 12/9 | [言語処理](docs/language-processing/README.md) | 自然言語処理の基礎、BERTでの穴埋め予測と文章分類 |
 | 12/16 | [音声処理](docs/speech-processing/README.md) | Whisperでの文字起こし、声の変換、実録音と変換音声の比較 |
